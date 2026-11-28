@@ -877,12 +877,17 @@
     "date": "2026-11-27",
     "followers": 1028,
     "postsPerDay": 5,
-    "accountViews": 740
+    "accountViews": 741
   },
   {
     "date": "2026-11-28",
     "followers": 1028,
     "postsPerDay": 5,
-    "accountViews": 0
+    "accountViews": 594
+  },
+  {
+    "date": "2026-11-29",
+    "followers": 1028,
+    "postsPerDay": 5
   }
 ]
