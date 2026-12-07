@@ -1,46 +1,4 @@
 {
-  "18107808674200800": {
-    "postedAt": "2026-11-16T11:30:29.522Z",
-    "s24": {
-      "views": 140,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-17T13:39:33.610Z"
-    },
-    "s72": {
-      "views": 140,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-19T13:35:08.804Z"
-    }
-  },
-  "18124596421946255": {
-    "postedAt": "2026-11-16T12:23:14.938Z",
-    "s24": {
-      "views": 41,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-17T13:39:33.610Z"
-    },
-    "s72": {
-      "views": 42,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-19T13:35:08.804Z"
-    }
-  },
   "18495121387110819": {
     "postedAt": "2026-11-17T04:16:02.836Z",
     "s24": {
@@ -1275,6 +1233,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-05T13:31:38.294Z"
+    },
+    "s72": {
+      "views": 14,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-07T15:50:21.714Z"
     }
   },
   "18116256473229210": {
@@ -1287,6 +1254,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-05T13:31:38.294Z"
+    },
+    "s72": {
+      "views": 28,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-07T15:50:21.714Z"
     }
   },
   "18023313509734222": {
@@ -1299,6 +1275,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-05T13:31:38.294Z"
+    },
+    "s72": {
+      "views": 13,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-07T15:50:21.714Z"
     }
   },
   "18237949456323285": {
@@ -1311,6 +1296,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-05T13:31:38.294Z"
+    },
+    "s72": {
+      "views": 26,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-07T15:50:21.714Z"
     }
   },
   "18102946784213850": {
@@ -1395,6 +1389,42 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-07T03:39:04.456Z"
+    }
+  },
+  "18119932177827396": {
+    "postedAt": "2026-12-06T11:14:14.991Z",
+    "s24": {
+      "views": 835,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-07T15:50:21.714Z"
+    }
+  },
+  "18122839808281171": {
+    "postedAt": "2026-12-06T11:22:28.260Z",
+    "s24": {
+      "views": 22,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-07T15:50:21.714Z"
+    }
+  },
+  "17981110406931349": {
+    "postedAt": "2026-12-06T12:18:12.662Z",
+    "s24": {
+      "views": 236,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-07T15:50:21.714Z"
     }
   }
 }
