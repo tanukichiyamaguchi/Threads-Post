@@ -1,46 +1,4 @@
 {
-  "18495121387110819": {
-    "postedAt": "2026-11-17T04:16:02.836Z",
-    "s24": {
-      "views": 38,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-18T03:46:41.771Z"
-    },
-    "s72": {
-      "views": 39,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-19T22:18:57.729Z"
-    }
-  },
-  "18113753870164988": {
-    "postedAt": "2026-11-17T04:24:16.562Z",
-    "s24": {
-      "views": 25,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-18T03:46:41.771Z"
-    },
-    "s72": {
-      "views": 26,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-20T03:34:36.635Z"
-    }
-  },
   "18066050957529459": {
     "postedAt": "2026-11-17T13:32:10.371Z",
     "s24": {
@@ -1317,6 +1275,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-05T21:57:16.628Z"
+    },
+    "s72": {
+      "views": 53,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-08T05:14:04.981Z"
     }
   },
   "18061584368800021": {
@@ -1329,6 +1296,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-06T03:20:26.618Z"
+    },
+    "s72": {
+      "views": 48,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-08T05:14:04.981Z"
     }
   },
   "18149614222587141": {
@@ -1425,6 +1401,18 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-07T15:50:21.714Z"
+    }
+  },
+  "18214491868371043": {
+    "postedAt": "2026-12-07T03:51:29.292Z",
+    "s24": {
+      "views": 55,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-08T05:14:04.981Z"
     }
   }
 }
