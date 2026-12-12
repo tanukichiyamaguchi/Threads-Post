@@ -1,88 +1,4 @@
 {
-  "18182468701442149": {
-    "postedAt": "2026-11-21T03:22:22.842Z",
-    "s24": {
-      "views": 38,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-22T02:23:05.393Z"
-    },
-    "s72": {
-      "views": 38,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-24T04:51:29.562Z"
-    }
-  },
-  "17914872642584227": {
-    "postedAt": "2026-11-21T10:38:14.420Z",
-    "s24": {
-      "views": 86,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-22T09:57:19.395Z"
-    },
-    "s72": {
-      "views": 86,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-24T04:51:29.562Z"
-    }
-  },
-  "18098678180141971": {
-    "postedAt": "2026-11-21T11:59:00.365Z",
-    "s24": {
-      "views": 65,
-      "likes": 1,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-22T17:55:21.816Z"
-    },
-    "s72": {
-      "views": 65,
-      "likes": 1,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-24T17:58:33.143Z"
-    }
-  },
-  "18484681819112489": {
-    "postedAt": "2026-11-21T12:35:49.744Z",
-    "s24": {
-      "views": 41,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-22T17:55:21.816Z"
-    },
-    "s72": {
-      "views": 41,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-11-24T17:58:33.143Z"
-    }
-  },
   "18083783738381132": {
     "postedAt": "2026-11-22T03:06:54.142Z",
     "s24": {
@@ -1152,6 +1068,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-10T10:31:52.317Z"
+    },
+    "s72": {
+      "views": 76,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-12T14:56:05.545Z"
     }
   },
   "18001653102045581": {
@@ -1164,6 +1089,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-10T10:31:52.317Z"
+    },
+    "s72": {
+      "views": 6,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-12T14:56:05.545Z"
     }
   },
   "17942608278122330": {
@@ -1212,6 +1146,78 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-11T23:46:03.966Z"
+    }
+  },
+  "18134333449692292": {
+    "postedAt": "2026-12-09T13:47:15.445Z",
+    "s72": {
+      "views": 165,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-12T14:56:05.545Z"
+    }
+  },
+  "18120566747138193": {
+    "postedAt": "2026-12-11T11:19:14.487Z",
+    "s24": {
+      "views": 349,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-12T14:56:05.545Z"
+    }
+  },
+  "17920271217513126": {
+    "postedAt": "2026-12-11T11:27:28.342Z",
+    "s24": {
+      "views": 117,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-12T14:56:05.545Z"
+    }
+  },
+  "18073405907787347": {
+    "postedAt": "2026-12-11T11:35:41.011Z",
+    "s24": {
+      "views": 290,
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-12T14:56:05.545Z"
+    }
+  },
+  "18067723016660060": {
+    "postedAt": "2026-12-11T12:54:25.378Z",
+    "s24": {
+      "views": 9,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-12T14:56:05.545Z"
+    }
+  },
+  "18425266666084598": {
+    "postedAt": "2026-12-11T13:39:09.275Z",
+    "s24": {
+      "views": 144,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-12T14:56:05.545Z"
     }
   }
 }
