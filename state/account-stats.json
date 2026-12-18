@@ -997,11 +997,12 @@
     "date": "2026-12-17",
     "followers": 1019,
     "postsPerDay": 5,
-    "accountViews": 531
+    "accountViews": 616
   },
   {
     "date": "2026-12-18",
     "followers": 1018,
-    "postsPerDay": 5
+    "postsPerDay": 5,
+    "accountViews": 0
   }
 ]
