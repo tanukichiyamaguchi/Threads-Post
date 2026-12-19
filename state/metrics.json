@@ -1008,6 +1008,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-18T01:34:31.818Z"
+    },
+    "s72": {
+      "views": 17,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-19T23:13:06.967Z"
     }
   },
   "18361468969217618": {
@@ -1092,6 +1101,18 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-19T14:24:09.412Z"
+    }
+  },
+  "18129576764233065": {
+    "postedAt": "2026-12-19T00:58:58.329Z",
+    "s24": {
+      "views": 187,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-19T23:13:06.967Z"
     }
   }
 }
