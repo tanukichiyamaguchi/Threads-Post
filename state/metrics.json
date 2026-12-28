@@ -1,46 +1,4 @@
 {
-  "18126847388318637": {
-    "postedAt": "2026-12-07T12:54:06.435Z",
-    "s24": {
-      "views": 10,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-12-08T18:51:10.066Z"
-    },
-    "s72": {
-      "views": 11,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-12-10T10:31:52.317Z"
-    }
-  },
-  "18169232839427301": {
-    "postedAt": "2026-12-07T13:10:51.574Z",
-    "s24": {
-      "views": 397,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-12-08T18:51:10.066Z"
-    },
-    "s72": {
-      "views": 398,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-12-10T10:31:52.317Z"
-    }
-  },
   "17988181704091562": {
     "postedAt": "2026-12-08T02:37:36.731Z",
     "s24": {
@@ -81,18 +39,6 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-11T05:59:39.158Z"
-    }
-  },
-  "18126332048515892": {
-    "postedAt": "2026-12-07T12:45:52.435Z",
-    "s72": {
-      "views": 356,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-12-10T10:31:52.317Z"
     }
   },
   "18421334836083239": {
@@ -1401,6 +1347,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-26T16:30:45.183Z"
+    },
+    "s72": {
+      "views": 22,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-28T19:15:56.139Z"
     }
   },
   "17959907790038669": {
@@ -1485,6 +1440,18 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-28T07:02:26.449Z"
+    }
+  },
+  "17900470887618129": {
+    "postedAt": "2026-12-27T14:27:15.516Z",
+    "s24": {
+      "views": 106,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-28T19:15:56.139Z"
     }
   }
 }
