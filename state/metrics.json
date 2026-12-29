@@ -1,25 +1,4 @@
 {
-  "18380686354211872": {
-    "postedAt": "2026-12-08T03:34:21.666Z",
-    "s24": {
-      "views": 37,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-12-09T04:54:20.787Z"
-    },
-    "s72": {
-      "views": 38,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "fetchedAt": "2026-12-11T05:59:39.158Z"
-    }
-  },
   "18421334836083239": {
     "postedAt": "2026-12-09T11:41:46.134Z",
     "s24": {
@@ -1389,6 +1368,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-27T09:02:35.121Z"
+    },
+    "s72": {
+      "views": 237,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-29T12:52:16.766Z"
     }
   },
   "18463313791127028": {
@@ -1401,6 +1389,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-27T17:01:01.418Z"
+    },
+    "s72": {
+      "views": 40,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-29T12:52:16.766Z"
     }
   },
   "18020385590995330": {
@@ -1413,6 +1410,15 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-27T17:01:01.418Z"
+    },
+    "s72": {
+      "views": 40,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-29T12:52:16.766Z"
     }
   },
   "17889500484522640": {
@@ -1473,6 +1479,42 @@
       "quotes": 0,
       "shares": 0,
       "fetchedAt": "2026-12-29T03:04:40.200Z"
+    }
+  },
+  "17923586541519671": {
+    "postedAt": "2026-12-28T11:09:29.366Z",
+    "s24": {
+      "views": 175,
+      "likes": 0,
+      "replies": 2,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-29T12:52:16.766Z"
+    }
+  },
+  "18153840997568490": {
+    "postedAt": "2026-12-28T12:24:19.274Z",
+    "s24": {
+      "views": 21,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-29T12:52:16.766Z"
+    }
+  },
+  "18135663884483037": {
+    "postedAt": "2026-12-28T13:28:03.862Z",
+    "s24": {
+      "views": 223,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0,
+      "fetchedAt": "2026-12-29T12:52:16.766Z"
     }
   }
 }
