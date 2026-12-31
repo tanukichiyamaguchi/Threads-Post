@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-07-05",
-    "accountViews": 11272
-  },
-  {
     "date": "2026-07-06",
     "accountViews": 3958
   },
@@ -1073,6 +1069,11 @@
     "date": "2026-12-31",
     "followers": 1014,
     "postsPerDay": 5,
-    "accountViews": 3
+    "accountViews": 178
+  },
+  {
+    "date": "2027-01-01",
+    "followers": 1013,
+    "postsPerDay": 5
   }
 ]
