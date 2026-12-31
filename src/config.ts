@@ -13,6 +13,8 @@ export const paths = {
   contentPlan: path.join(root, "state", "content-plan.json"),
   // 手動メンテのクーポン（正確な価格・内容。あればリサーチ結果より優先）
   coupons: path.join(root, "config", "coupons.json"),
+  // お店の休業日（来店訴求の投稿を出さない日）
+  closedDays: path.join(root, "config", "closed-days.json"),
 };
 
 export interface Brand {
@@ -50,6 +52,22 @@ export const brand: Brand = JSON.parse(fs.readFileSync(paths.brand, "utf8"));
 brand.appealPostsPerDay = Math.max(0, Math.floor(Number(brand.appealPostsPerDay) || 0));
 brand.appealThemes = Array.isArray(brand.appealThemes) ? brand.appealThemes : [];
 brand.appealRules = Array.isArray(brand.appealRules) ? brand.appealRules : [];
+
+/**
+ * お店が休みの日か（dateStr は日本時間の YYYY-MM-DD）。
+ * ファイルが読めない時は「営業日」として扱い、投稿は止めない。
+ */
+export function isClosedDay(dateStr: string): boolean {
+  try {
+    const data = JSON.parse(fs.readFileSync(paths.closedDays, "utf8"));
+    const periods: Array<{ from?: string; to?: string }> = Array.isArray(data?.periods)
+      ? data.periods
+      : [];
+    return periods.some((p) => !!p?.from && !!p?.to && p.from <= dateStr && dateStr <= p.to);
+  } catch {
+    return false;
+  }
+}
 
 function req(name: string): string {
   const v = process.env[name];
