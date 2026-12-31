@@ -1,4 +1,4 @@
-import { env, brand } from "./config";
+import { env, brand, isClosedDay } from "./config";
 import { ThreadsClient } from "./threads";
 import { clip } from "./text";
 import { generatePost, generateAppealPost, composePostText } from "./anthropic";
@@ -284,7 +284,11 @@ async function main(): Promise<void> {
     const slots = computeDailySlots(now);
     let st = loadScheduleState();
     if (st.date !== now.dateStr) st = { date: now.dateStr, fired: [] };
-    const appealSlots = appealSlotIndices(slots.length, brand.appealPostsPerDay);
+    // お店が休みの日は、来店をお誘いする投稿を出さない（その枠は美容情報の投稿にする）
+    const appealSlots = appealSlotIndices(
+      slots.length,
+      isClosedDay(now.dateStr) ? 0 : brand.appealPostsPerDay,
+    );
 
     const due = slots
       .map((min, i) => ({ min, i }))
